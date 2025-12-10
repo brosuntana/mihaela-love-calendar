@@ -1,2 +1,2 @@
-# maela-love-calendar
+# mihaela-love-calendar
 te iubesc frumoasa mea
